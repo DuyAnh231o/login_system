@@ -1,0 +1,85 @@
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #e8f0f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Card */
+.login-card {
+    width: 320px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    padding: 40px 30px;
+    text-align: center;
+}
+
+/* Header */
+.login-card h3 {
+    margin-bottom: 25px;
+    color: #2575fc;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* Input */
+.input-box {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-box input:focus {
+    border-color: #2575fc;
+    box-shadow: 0 2px 5px rgba(37,117,252,0.3);
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2575fc;
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1b5fd3;
+}
+
+/* Link */
+.link {
+    margin-top: 15px;
+}
+
+.link a {
+    color: #2575fc;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.link a:hover {
+    text-decoration: underline;
+}
